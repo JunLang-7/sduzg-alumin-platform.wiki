@@ -7,4 +7,4 @@
 - [部署说明](部署说明) — Compose 启动、服务端口、环境配置、迁移与排障
 - [版本发布记录](版本发布记录) — 各版本新增功能、数据库变化与升级说明
 
-源码、Issue 与 PR 见 [本仓库](https://github.com/JunLang-7/sduzg-alumin-platform)。
+源码、Issue 与 PR 见 https://github.com/JunLang-7/sduzg-alumin-platform。
